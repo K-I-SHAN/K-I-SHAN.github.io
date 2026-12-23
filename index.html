@@ -24,9 +24,10 @@ a{color:var(--accent)}
 <h1>Kishan N</h1>
 <p>2026 BCA graduate in Enterprise Technology and Data Centre Architecture, Bengaluru. My focus is Linux and hardware troubleshooting. Looking for Linux Administrator, Junior System Administrator, NOC and IT Support roles. Available immediately, including 24x7 rotational shifts.</p>
 <div class="status">home lab status
-[in progress]  Ubuntu Server VM and SSH access
-[planned]      Backups, hardening, Ansible,
-               monitoring, file sharing</div>
+[done]         Ubuntu Server and SSH access
+[in progress]  Snapshots, backups and restores
+[planned]      Hardening, Ansible, monitoring,
+               file sharing</div>
 
 <h2>Skills</h2>
 <h3>Linux</h3>
@@ -42,7 +43,12 @@ a{color:var(--accent)}
 
 <h2>Projects</h2>
 <h3>VirtualBox home lab <span class="muted">(in progress)</span></h3>
-<p>Building an Ubuntu Server lab to practise system administration.</p>
+<ul>
+<li>Installed Ubuntu Server in a VirtualBox VM and set up SSH access through NAT port forwarding.</li>
+<li>Traced a refused SSH connection to the VM’s network settings and fixed it.</li>
+<li>Reset a forgotten password through the GRUB boot menu.</li>
+<li>Took a VM snapshot, restored it and confirmed that a later test file was gone.</li>
+</ul>
 <h3>AI-Based Terminal (Tron) <span class="muted">(final-year project, team of two)</span></h3>
 <p>A web terminal built with React, FastAPI and WebSockets that runs shell commands and streams the output to the browser. It turns plain-English requests into commands with an explanation, using OpenAI with a fallback parser. It has command timeouts, output limits and automatic reconnection, and was manually tested on Windows.</p>
 <h3>Enterprise virtualization lab</h3>
