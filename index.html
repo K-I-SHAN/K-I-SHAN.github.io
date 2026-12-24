@@ -25,8 +25,9 @@ a{color:var(--accent)}
 <p>2026 BCA graduate in Enterprise Technology and Data Centre Architecture, Bengaluru. My focus is Linux and hardware troubleshooting. Looking for Linux Administrator, Junior System Administrator, NOC and IT Support roles. Available immediately, including 24x7 rotational shifts.</p>
 <div class="status">home lab status
 [done]         Ubuntu Server and SSH access
-[in progress]  Snapshots, backups and restores
-[planned]      Hardening, Ansible, monitoring,
+[done]         Snapshots, backup and restore
+[done]         Linux hardening
+[planned]      Ansible, monitoring,
                file sharing</div>
 
 <h2>Skills</h2>
@@ -48,6 +49,10 @@ a{color:var(--accent)}
 <li>Traced a refused SSH connection to the VM’s network settings and fixed it.</li>
 <li>Reset a forgotten password through the GRUB boot menu.</li>
 <li>Took a VM snapshot, restored it and confirmed that a later test file was gone.</li>
+<li>Exported the VM, imported it as a separate copy and verified login and files.</li>
+<li>Secured SSH with key-only login and set up a UFW firewall that allows only incoming SSH by rule.</li>
+<li>Installed updates after taking a snapshot, then rebooted and rechecked services and security settings.</li>
+<li>Created a user without sudo, confirmed admin commands were refused and reviewed authentication logs.</li>
 </ul>
 <h3>AI-Based Terminal (Tron) <span class="muted">(final-year project, team of two)</span></h3>
 <p>A web terminal built with React, FastAPI and WebSockets that runs shell commands and streams the output to the browser. It turns plain-English requests into commands with an explanation, using OpenAI with a fallback parser. It has command timeouts, output limits and automatic reconnection, and was manually tested on Windows.</p>
